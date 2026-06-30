@@ -1,4 +1,21 @@
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
-results.csv
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Project specifics
+chrome_profile/
+input_companies.csv
+leads_encontrados.csv
+*.log
+*.html
+*.png
